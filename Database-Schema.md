@@ -5,8 +5,8 @@
 | column name       | data type | details                   |
 |:-----------------:|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
-| `username`        | string    | not null, indexed, unique |
-| `email`           | string    | not null, indexed, unique |
+| `username`        | string    | not null, unique          |
+| `email`           | string    | not null, unique          |
 | `password`        | string    | not null                  |
 | `createdAt`       | datetime  | not null                  |
 | `updatedAt`       | datetime  | not null                  |
@@ -14,7 +14,6 @@
 - `email` has **unique**, **not null** constraint
 - `username` has **unique**, **not null** constraint
 - `password` has **unique** constraint
-
 ### Relationships
 - `User` `hasMany` `Playlists` associations
 - `User` `hasMany` `Likes` associations
@@ -89,7 +88,6 @@
 - `title` has **not null**, **unique** constraint
 - `userId` has **unique** constraint
 - `album` has **unique** constraint
-
 ### Indexes
 - Unique [`userId`, `album`]
 
