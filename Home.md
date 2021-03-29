@@ -3,7 +3,7 @@
 ### [API Routes]
 ### [Database Schema]
 ### [Front End Routes]
-### [Feature List]
+### [Features]
 
 [API Routes]: ./API-Routes
 [Database Schema]: ./Database-Schema
