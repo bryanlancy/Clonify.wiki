@@ -1,1 +1,1 @@
-# Database Schema
+## Schema for PostgreSQL using Sequelize
