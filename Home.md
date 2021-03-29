@@ -7,5 +7,5 @@ Welcome to the Clonify wiki!
 
 [API Routes]: ./API-Routes
 [Database Schema]: ./Database-Schema
-[Front End Routes]: ./Frontend-Routes
+[Front End Routes]: ./Front-End-Routes
 [Feature List]: ./Feature-List
