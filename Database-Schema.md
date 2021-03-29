@@ -50,7 +50,7 @@
 | `createdAt`       | datetime  | not null                              |
 | `updatedAt`       | datetime  | not null                              |
 ### Constraints
-- `url` has **unique** constraint ***spotify open url??***
+- `url` has **unique** constraint
 - `userId` has **unique** constraint
 ### Relationships
 - `Likes` `belongsTo` `Users` associations
@@ -67,10 +67,10 @@
 | `createdAt`       | datetime  | not null                              |
 | `updatedAt`       | datetime  | not null                              |
 ### Constraints
-- `url` has **unique** constraint ***spotify open url??***
+- `url` has **unique** constraint
 - `userId` has **unique** constraint
 ### Relationships
-- `Likes` `belongsTo` `Users` associations
+- `Follows` `belongsTo` `Users` associations
 
 <hr>
 
@@ -81,13 +81,15 @@
 | `id`              | integer   | not null, primary key                 |
 | `title`           | string    | not null, indexed, unique             |
 | `userId`          | string    | not null, foreignKey, indexed, unique |
-| `album`           | string    | not null, foreignKey, indexed, unique |
+| `album`           | string    | not null, unique                      |
 | `createdAt`       | datetime  | not null                              |
 | `updatedAt`       | datetime  | not null                              |
 ### Constraints
 - `title` has **not null**, **unique** constraint
 - `userId` has **unique** constraint
 - `album` has **unique** constraint
+### Relationships
+- `Uploads` `belongsTo` `Users` associations
 ### Indexes
 - Unique [`userId`, `album`]
 
