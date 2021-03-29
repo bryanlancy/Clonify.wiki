@@ -1,1 +1,1 @@
-Welcome to the Clonify wiki!
+# Database Schema
