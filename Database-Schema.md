@@ -16,9 +16,9 @@
 - `password` has **unique** constraint
 
 ### Relationships
-- User `hasMany` `Playlists` associations
-- User `hasMany` `Likes` associations
-- User `hasMany` `Uploads` associations
+- `User` `hasMany` `Playlists` associations
+- `User` `hasMany` `Likes` associations
+- `User` `hasMany` `Uploads` associations
 
 <hr>
 
@@ -35,7 +35,6 @@
 ### Constraints
 - `title` has **unique** constraint
 - `songs` has **not null**, **unique** constraint
-
 - `title` `userId` has unique constraint from same index
 ### Relationships
 - `Playlists` `belongsTo` `Users` associations
