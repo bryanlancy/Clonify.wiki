@@ -82,13 +82,15 @@
 | `id`              | integer   | not null, primary key                 |
 | `title`           | string    | not null, indexed, unique             |
 | `userId`          | string    | not null, foreignKey, indexed, unique |
+| `album`           | string    | not null, foreignKey, indexed, unique |
 | `createdAt`       | datetime  | not null                              |
 | `updatedAt`       | datetime  | not null                              |
 ### Constraints
 - `title` has **not null**, **unique** constraint
 - `userId` has **unique** constraint
+- `album` has **unique** constraint
 
 ### Indexes
-    - Unique [`userId`, `album`]
+- Unique [`userId`, `album`]
 
 <hr>
