@@ -3,7 +3,7 @@ Welcome to the Clonify wiki!
 ## [API Routes]
 ## [Database Schema]
 ## [Frontend Routes]
-## [MVP Feature List]
+## [Feature List]
 
 [API Routes]: ./API-Routes
 [Database Schema]: ./Database-Schema
