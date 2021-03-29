@@ -1,4 +1,4 @@
-Welcome to the Clonify wiki!
+## Welcome to the Clonify wiki!
 
 ### [API Routes]
 ### [Database Schema]
